@@ -1,0 +1,7 @@
+https://github.com/anajulia2906/IA.git
+
+anajulia2906
+anajuliaquines@gmail.com
+
+git config --global user.name "anajulia2906"
+git config --global user.email "anajuliaquines@gmail.com"
